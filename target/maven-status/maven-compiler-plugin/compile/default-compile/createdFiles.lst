@@ -1,0 +1,14 @@
+com/rahul/ecommerce/productservice/dto/ProductResponse.class
+com/rahul/ecommerce/productservice/dto/ProductRequest$ProductRequestBuilder.class
+com/rahul/ecommerce/productservice/entity/Product$ProductBuilder.class
+com/rahul/ecommerce/productservice/ProductServiceApplication.class
+com/rahul/ecommerce/productservice/service/ProductService.class
+com/rahul/ecommerce/productservice/controller/ProductController.class
+com/rahul/ecommerce/productservice/service/ProductServiceImpl.class
+com/rahul/ecommerce/productservice/entity/Product.class
+com/rahul/ecommerce/productservice/dto/ProductRequest.class
+com/rahul/ecommerce/productservice/dto/InventoryRequest.class
+com/rahul/ecommerce/productservice/dto/InventoryRequest$InventoryRequestBuilder.class
+com/rahul/ecommerce/productservice/client/InventoryServiceFeignClient.class
+com/rahul/ecommerce/productservice/dto/ProductResponse$ProductResponseBuilder.class
+com/rahul/ecommerce/productservice/repository/ProductRepository.class
